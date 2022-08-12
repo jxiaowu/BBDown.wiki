@@ -1,0 +1,1 @@
+https://pipelines.actions.githubusercontent.com/serviceHosts/008ffdcf-83e3-4412-94e7-391d49de4db4/_apis/pipelines/1/runs/99/signedartifactscontent?artifactName=BBDown_win-x64&urlExpires=2022-08-12T09%3A39%3A51.0765236Z&urlSigningMethod=HMACV2&urlSignature=4WTmqAbwrDqmzrgshgeaOAVy8cE8FpYKTLTjwqSTz5Y%3D
